@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/output.css" rel="stylesheet">
+    <title>Frontend Mentor | Product list with cart</title>
+</head>
+<body>
+    <main class="mx-auto w-[375px] md:w-3xl lg:w-[1440px]">
+        <section class="flex flex-col items-center p-6 bg-rose-50">
+            <div class="lg:flex lg:gap-8 lg:py-[88px]">
+                <div>
+                    <h1 class="tp-1 text-rose-900 mb-8">Desserts</h1>
+                    <div id="menuList" class="mb-8 md:grid md:grid-cols-3 md:grid-row-3 md:gap-6 lg:w-[800px]"></div>
+                </div>
+                <div id="cartContainer" class="lg:w-sm"></div>
+            </div>  
+        </section>
+    
+        <section id="modalContainer" class="w-[375px] bg-white flex flex-col"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

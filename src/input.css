@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'Red-Hat';
+    src: url('/assets/fonts/RedHatText-VariableFont_wght.ttf') format('truetype');
+}
+
+@theme {
+    --font-RedHat: 'Red-Hat', sans-serif;
+    --text-40: 2.5rem;
+    --color-red: hsl(14, 86%, 42%);
+    --color-rose-50: hsl(20, 50%, 98%);
+    --color-rose-100: hsl(13, 31%, 94%);
+    --color-rose-300: hsl(14, 25%, 72%);
+    --color-rose-400: hsl(7, 20%, 60%);
+    --color-rose-500: hsl(12, 20%, 44%);
+    --color-rose-900: hsl(14, 65%, 9%);
+    --color-green: hsl(159, 69%, 38%);
+}
+
+@layer components {
+    .tp-1 {
+        @apply font-RedHat font-bold text-40 leading-[1]
+    }
+
+    .tp-2 {
+        @apply font-RedHat font-bold text-2xl leading-[1.2]
+    }
+
+    .tp-3 {
+        @apply font-RedHat font-semibold text-base leading-[1.6]
+    }
+
+    .tp-4 {
+        @apply font-RedHat text-sm leading-[1.5]
+    }
+
+    .tp-4-bold {
+        @apply font-RedHat font-semibold text-sm leading-[1.5]
+    }
+}
