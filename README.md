@@ -25,8 +25,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub](https://your-solution-url.com)
-- Live Site URL: [Netlify](https://your-live-site-url.com)
+- Solution URL: [GitHub](https://github.com/Andrilee88/Product-List-with-Cart)
+- Live Site URL: [Netlify](https://front-mentor-product-list-with-cart.netlify.app/)
 
 ## My process
 
